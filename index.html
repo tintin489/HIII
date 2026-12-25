@@ -1,0 +1,59 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Little Check-In 💗</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="hearts">
+        💗 💕 💖 💗 💕
+    </div>
+
+    <div class="container">
+
+        <div class="emoji">🌷</div>
+
+        <h1>A Little Check-In</h1>
+        <p class="subtitle">
+            Hey! I just want to know how you're doing today.
+        </p>
+
+        <div id="question-box">
+
+            <h2 id="question">Are you happy today? 😊</h2>
+
+            <div id="answers">
+                <button onclick="answer('Yes! 😊')">
+                    Yes, I am!
+                </button>
+
+                <button onclick="answer('A little bit 🥺')">
+                    A little bit
+                </button>
+
+                <button onclick="answer('Not really 😔')">
+                    Not really
+                </button>
+            </div>
+
+        </div>
+
+        <div id="result" class="hidden">
+            <h2 id="result-title"></h2>
+            <p id="result-message"></p>
+            <button onclick="restart()">Start Again 💗</button>
+        </div>
+
+        <p class="footer">
+            Someone wishes you a beautiful day. 💌
+        </p>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
